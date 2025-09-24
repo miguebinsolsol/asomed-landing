@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Asomed SpA — Comunicaciones en Salud (Medipass · Chile)</title>
+  <meta name="description" content="Asomed SpA es un prestador de servicios de salud en Chile que integra comunicaciones seguras por SMS y voz entre médicos y pacientes. Inscritos en Medipass.">
+  <meta property="og:title" content="Asomed SpA — Comunicaciones en Salud" />
+  <meta property="og:description" content="Comunicaciones seguras y reguladas médico–paciente vía SMS y llamadas. Inscritos en Medipass. RUT 77.622.354-9." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0ea5e9" />
+  <link rel="icon" href="/assets/favicon.ico">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --surface:#ffffff;
+      --ink:#0f172a;
+      --muted:#475569;
+      --line:#e2e8f0;
+      --brand:#0ea5e9;
+      --ok:#16a34a;
+    }
+
+    *{box-sizing:border-box}
+    html,body{
+      margin:0; padding:0;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif;
+      background: url('https://images.unsplash.com/photo-1580281657521-6a6d5c02aa12?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80') no-repeat center top fixed,
+                  linear-gradient(180deg,#f7fbff,#ffffff);
+      background-size:cover;
+      color:var(--ink);
+    }
+    body::after{
+      content:"";
+      position:fixed;inset:0;
+      background:rgba(247,251,255,0.85);
+      backdrop-filter:blur(2px);
+      z-index:-1;
+    }
+
+    a{color:var(--brand); text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    .container{max-width:1100px; margin:0 auto; padding:28px}
+
+    .nav{display:flex; align-items:center; justify-content:space-between; gap:16px}
+    .brand{display:flex; align-items:center; gap:12px; font-weight:800; letter-spacing:.2px}
+    .badge{font-size:12px; color:#0b4661; background:#e6f6ff; padding:6px 10px; border-radius:999px; border:1px solid #cdeefe}
+
+    .hero{display:grid; grid-template-columns:1.2fr 1fr; gap:28px; align-items:center; margin-top:28px}
+
+    .card{background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:22px; box-shadow:0 8px 24px rgba(2,132,199,.08)}
+
+    h1{font-size:clamp(28px,4vw,44px); line-height:1.1; margin:10px 0 6px; color:#0b3551}
+    h2{font-size:clamp(20px,3vw,28px); margin:0 0 10px; color:#0b3551}
+    h3{margin:0 0 8px; color:#0b4661}
+    p{color:var(--muted)}
+    ul{padding-left:18px; color:var(--muted)}
+
+    .kpis{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:14px}
+    .kpi{background:#f8fbff; border:1px solid var(--line); border-radius:12px; padding:14px}
+    .kpi strong{font-size:18px; color:#0b4661}
+
+    .grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+    .section{margin-top:36px}
+
+    .list-check li{margin:8px 0}
+    .list-check li::marker{color:var(--ok)}
+
+    .muted{color:var(--muted)}
+    .pill{display:inline-flex; align-items:center; gap:8px; background:#ecfdf5; border:1px solid #bbf7d0; color:#065f46; padding:6px 10px; border-radius:999px; font-size:12px}
+
+    .cta{display:flex; gap:12px; flex-wrap:wrap; margin-top:14px}
+    .btn{display:inline-flex; align-items:center; gap:10px; padding:10px 14px; border-radius:10px; border:1px solid #cdeefe; background:linear-gradient(180deg,#e6f6ff,#dff2ff); color:#063b4a; font-weight:600}
+    .btn:hover{background:linear-gradient(180deg,#dff2ff,#d6eeff); border-color:#bfe8fe}
+    .btn.secondary{background:#ffffff; color:#0b4661; border:1px solid var(--line)}
+    .btn.secondary:hover{background:#f8fbff}
+
+    .cols{display:grid; grid-template-columns:1fr 1fr; gap:18px}
+
+    footer{margin:38px 0 10px; border-top:1px dashed var(--line); padding-top:18px}
+    .mono{font-family:ui-monospace, Menlo, Monaco, Consolas,"Liberation Mono","Courier New", monospace}
+
+    @media (max-width: 900px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.cols{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width: 560px){.kpis{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <div class="brand">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 3l2.2 4.46 4.92.72-3.56 3.47.84 4.88L12 14.9 7.6 16.53l.84-4.88L4.88 8.18l4.92-.72L12 3z" stroke="#38bdf8" stroke-width="1.2"/></svg>
+        Asomed <span class="muted">SpA</span>
+        <span class="badge">RUT 77.622.354-9 · Chile</span>
+      </div>
+      <div class="badge" aria-label="status">Inscritos en Medipass · Uso en salud</div>
+    </nav>
+
+    <section class="hero">
+      <div class="card">
+        <h1>Comunicaciones seguras médico–paciente</h1>
+        <p>Asomed SpA es un prestador de salud en Chile que construye una capa de comunicación <strong>centrada en el cumplimiento</strong> para <strong>notificaciones por SMS</strong> y <strong>llamadas de voz</strong> entre médicos acreditados y pacientes. Estamos inscritos en <strong>Medipass</strong> y utilizamos telefonía únicamente con fines asistenciales — sin marketing ni envíos masivos.</p>
+        <div class="kpis">
+          <div class="kpi"><strong>Uso</strong><br><span class="muted">SMS y Voz (Chile)</span></div>
+          <div class="kpi"><strong>Alcance</strong><br><span class="muted">Citas · OTP · Seguimientos</span></div>
+          <div class="kpi"><strong>Cumplimiento</strong><br><span class="muted">Salud · Opt‑in · Sin spam</span></div>
+        </div>
+        <div class="cta">
+          <a class="btn" href="#contacto">Contacto</a>
+          <a class="btn secondary" href="#cumplimiento">Cumplimiento & Evidencias</a>
+        </div>
+      </div>
+      <aside class="card" aria-labelledby="rapido">
+        <h2 id="rapido">Puntos clave</h2>
+        <ul class="list-check">
+          <li><strong>SMS transaccional:</strong> recordatorios de citas, códigos de un solo uso para médicos, avisos de estado.</li>
+          <li><strong>Llamadas de voz:</strong> ingreso de pacientes al DID chileno; devolución de llamadas por médicos/soporte.</li>
+          <li><strong>Audiencia:</strong> médicos registrados y pacientes con consentimiento.</li>
+          <li><strong>Sin marketing</strong>, sin listas de terceros, sin mensajería masiva.</li>
+        </ul>
+        <p class="pill" title="Solo ámbito sanitario">Tráfico exclusivo de salud · No spam</p>
+      </aside>
+    </section>
+
+    <section id="servicios" class="section">
+      <h2>Servicios</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>SMS (Transaccional)</h3>
+          <ul class="list-check">
+            <li>Confirmaciones y recordatorios de citas</li>
+            <li>Códigos de acceso (OTP) para médicos</li>
+            <li>Notificaciones de estado e indicaciones</li>
+          </ul>
+          <p class="muted mono">SMS ejemplo: "Hola [Paciente], Asomed confirma su cita con Dr(a). [Apellido] el [Fecha/Hora]."</p>
+        </div>
+        <div class="card">
+          <h3>Voz (Entrante y Saliente)</h3>
+          <ul class="list-check">
+            <li>Pacientes marcan nuestro número chileno para llegar a su médico o mesa de ayuda</li>
+            <li>Médicos devuelven llamadas para seguimiento</li>
+            <li>IVR de saludo y enrutamiento seguro</li>
+          </ul>
+          <p class="muted mono">Escenario: paciente llama → se enruta al médico/mesón; el médico devuelve la llamada desde el mismo número CL.</p>
+        </div>
+        <div class="card">
+          <h3>Audiencia & Consentimiento</h3>
+          <ul class="list-check">
+            <li>Médicos registrados y pacientes activos</li>
+            <li>Consentimiento explícito en la admisión</li>
+            <li>Opción fácil de baja para notificaciones</li>
+          </ul>
+          <p class="muted">El tráfico se limita a comunicaciones asistenciales. Sin listas externas.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="cumplimiento" class="section">
+      <h2>Cumplimiento & Evidencias</h2>
+      <div class="cols">
+        <div class="card">
+          <h3>Postura regulatoria</h3>
+          <ul class="list-check">
+            <li>Comunicaciones transaccionales, exclusivas del ámbito sanitario</li>
+            <li>Verificación de identidad de médicos y pacientes vía flujos Medipass</li>
+            <li>Resguardo de datos y acceso de menor privilegio</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Verificación pública</h3>
+          <p>Empresa: <strong>Asomed SpA</strong> (RUT <strong>77.622.354-9</strong>) — Chile. Representante legal: <strong>Liliana Rivera Sánchez</strong>.</p>
+          <ul>
+            <li>Registro de Empresas (CBRS): <a href="#" aria-label="Enlace al registro público">Añadir enlace aquí</a></li>
+            <li>Certificados remitidos a Twilio: <em>Vigencia</em> y <em>Estatutos</em> (PDF)</li>
+          </ul>
+          <p class="muted">Podemos aportar evidencias adicionales (con datos sensibles ocultos) si es requerido.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section">
+      <h2>Contacto</h2>
+      <div class="grid">
+        <div class="card">
+          <p><strong>Operaciones</strong><br>
+          Correo: <a href="mailto:contacto@asomed.cl">contacto@asomed.cl</a><br>
+          Teléfono (CL): <span class="mono">+56 9 4203 2704</span></p>
+          <p><strong>Dirección</strong><br>
+          Av. Providencia 2237, Providencia, Región Metropolitana, Chile</p>
+        </div>
+        <div class="card">
+          <h3>Estado</h3>
+          <ul class="list-check">
+            <li>Versión pública del sitio: <strong>ETA ≈ 2 meses</strong></li>
+            <li>Landing pública: <span class="pill">Esta página es el sitio provisorio</span></li>
+            <li>Integración con Twilio: pruebas internas en curso</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Alcance</h3>
+          <p class="muted">Toda mensajería y llamadas se limitan a servicios de salud. Sin marketing ni envíos masivos. La interacción requiere consentimiento del paciente y registro del profesional.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <small class="muted">© <span id="y"></span> Asomed SpA — Todos los derechos reservados · Última actualización: <span id="d"></span></small>
+    </footer>
+  </div>
+
+  <script>
+    (function(){
+      const d = new Date();
+      const yEl = document.getElementById('y');
+      const dEl = document.getElementById('d');
+      if(yEl) yEl.textContent = d.getFullYear();
+      if(dEl) dEl.textContent = d.toLocaleDateString('es-CL',{year:'numeric',month:'short',day:'2-digit'});
+    })();
+  </script>
+</body>
+</html>
